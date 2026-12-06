@@ -1,0 +1,25 @@
+{
+	"folders": [
+		{
+			"name": "Trabalho-final-PISO",
+			"path": "."
+		},
+		{
+			"name": "app",
+			"path": "../../Downloads/entrega_final_sht30/entrega/app"
+		},
+		{
+			"name": "bench",
+			"path": "../../Downloads/entrega_final_sht30/entrega/bench"
+		},
+		{
+			"name": "driver",
+			"path": "../../Downloads/entrega_final_sht30/entrega/driver"
+		},
+		{
+			"name": "dts",
+			"path": "../../Downloads/entrega_final_sht30/entrega/dts"
+		}
+	],
+	"settings": {}
+}

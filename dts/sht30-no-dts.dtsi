@@ -1,0 +1,8 @@
+/* Acrescentar ao am335x-boneblack-custom.dts (etapa final) */
+&i2c2 {
+    sht30: sht30@44 {
+        compatible = "sensirion,sht30";
+        reg = <0x44>;
+        status = "okay";
+    };
+};

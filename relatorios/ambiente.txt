@@ -1,0 +1,16 @@
+data: Thu Jan  1 01:01:35 UTC 1970
+kernel: Linux Sabrina-Beaglebone 5.10.168 #1 SMP Fri Nov 27 00:09:38 -03 2026 armv7l GNU/Linux
+model name	: ARMv7 Processor rev 2 (v7l)
+BogoMIPS	: 996.14
+Hardware	: Generic AM33XX (Flattened Device Tree)
+N=100 R=30
+CONFIG_NO_HZ_COMMON=y
+CONFIG_NO_HZ_IDLE=y
+# CONFIG_NO_HZ_FULL is not set
+CONFIG_NO_HZ=y
+CONFIG_HIGH_RES_TIMERS=y
+CONFIG_PREEMPT_NONE=y
+# CONFIG_PREEMPT_VOLUNTARY is not set
+# CONFIG_PREEMPT is not set
+CONFIG_HZ=100
+# CONFIG_PREEMPTIRQ_DELAY_TEST is not set
